@@ -42,7 +42,6 @@ func Server(c Config, address string) (*TCPServer, error) {
 		c.Port = 6379
 	}
 	// the conn will return the TCP pointer
-
 	listen, err := net.Listen("tcp", address)
 	if err != nil {
 		return nil, fmt.Errorf("error occured", err)
