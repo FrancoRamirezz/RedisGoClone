@@ -25,7 +25,7 @@ type Event struct {
 
 // command per each client request
 type Command struct {
-	cmd  string   // for reach command
+	cmd  string   // for command given
 	args []string // [Set, Get]
 }
 type Config struct {
@@ -88,7 +88,7 @@ func (s *TCPServer) HandleConnection(conn net.Conn) {
 	// create the infinite loop to iterate throught
 	re := bufio.NewReader(conn)
 	for {
-		// now reading the Redis command
+		
 		cmds, err := readCommands(re)
 		if err != nil && err != io.EOF {
 			fmt.Print("Error reading command", err)
