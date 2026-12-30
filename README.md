@@ -1,5 +1,5 @@
 # RedisGoClone
-I decided to dive deep into system design and I thought Redis would be great introduction for this
+I decided to dive deep into system design and I thought Redis would be a great introduction for this
 
 # Overview
 
